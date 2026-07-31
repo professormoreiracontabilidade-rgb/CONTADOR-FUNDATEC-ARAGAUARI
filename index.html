@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Questões 41 a 50 - Resolução Detalhada</title>
+<style>
+  @page {
+    size: A4;
+    margin: 1.7cm 1.6cm 1.7cm 1.8cm;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: #ececec;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #111;
+    line-height: 1.55;
+    font-size: 12pt;
+  }
+
+  .documento {
+    width: 210mm;
+    margin: 18px auto;
+    background: #fff;
+    padding: 0;
+    box-shadow: 0 0 14px rgba(0,0,0,.12);
+  }
+
+  .capa {
+    min-height: 297mm;
+    padding: 28mm 20mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    page-break-after: always;
+    break-after: page;
+  }
+
+  .capa h1 {
+    font-size: 24pt;
+    margin: 0 0 12px;
+    color: #8b0000;
+  }
+
+  .capa h2 {
+    font-size: 17pt;
+    margin: 0 0 26px;
+    font-weight: 700;
+  }
+
+  .capa .marca {
+    margin-top: 28px;
+    padding-top: 18px;
+    border-top: 2px solid #8b0000;
+    font-weight: 700;
+    font-size: 14pt;
+  }
+
+  .conteudo {
+    padding: 0;
+  }
+
+  .questao {
+    padding: 18mm 16mm 16mm 18mm;
+    page-break-before: always;
+    break-before: page;
+  }
+
+  .questao:first-of-type {
+    page-break-before: auto;
+    break-before: auto;
+  }
+
+  .titulo-questao {
+    color: #8b0000;
+    font-size: 17pt;
+    margin: 0 0 16px;
+    padding-bottom: 7px;
+    border-bottom: 2px solid #8b0000;
+  }
+
+  .enunciado {
+    border: 1.5px solid #444;
+    padding: 14px 16px;
+    background: #fafafa;
+    margin-bottom: 18px;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .enunciado p { margin: 0 0 10px; }
+  .enunciado p:last-child { margin-bottom: 0; }
+
+  .alternativa {
+    margin: 7px 0;
+    padding-left: 2px;
+  }
+
+  .resolucao {
+    margin-top: 16px;
+  }
+
+  .resolucao h3 {
+    font-size: 14pt;
+    color: #333;
+    margin: 18px 0 8px;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+
+  .bloco {
+    border-left: 4px solid #8b0000;
+    background: #fff7f7;
+    padding: 10px 13px;
+    margin: 10px 0;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .analise-alt {
+    margin: 12px 0;
+    padding: 10px 12px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .correta { border-left: 5px solid #1d7a31; }
+  .incorreta { border-left: 5px solid #b3261e; }
+
+  .formula {
+    font-family: "Courier New", monospace;
+    background: #f3f3f3;
+    padding: 8px 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .gabarito {
+    margin: 20px 0 0;
+    padding: 14px;
+    border: 2px solid #1d7a31;
+    background: #f2fff5;
+    font-size: 14pt;
+    font-weight: 700;
+    text-align: center;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 14px;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  th, td {
+    border: 1px solid #444;
+    padding: 8px;
+    text-align: center;
+  }
+
+  th { background: #8b0000; color: white; }
+
+  ul { margin-top: 6px; }
+
+  .rodape-final {
+    padding: 18mm;
+    page-break-before: always;
+    break-before: page;
+  }
+
+  @media print {
+    body { background: #fff; }
+    .documento {
+      width: auto;
+      margin: 0;
+      box-shadow: none;
+    }
+    .capa, .questao, .rodape-final {
+      padding-left: 0;
+      padding-right: 0;
+    }
+  }
+
+  @media screen and (max-width: 900px) {
+    .documento { width: 100%; margin: 0; }
+    .capa, .questao, .rodape-final { padding: 24px 18px; }
+  }
+</style>
+</head>
+<body>
+<div class="documento">
+  <section class="capa">
+    <h1>QUESTÕES 41 A 50</h1>
+    <h2>Resolução detalhada</h2>
+    <p>Material formatado em tamanho A4, com questões preservadas integralmente e resolução comentada.</p>
+    <div class="marca">Curso de Contabilidade Professor Moreira</div>
+  </section>
+
+  <main class="conteudo">
+
+    <section class="questao">
+      <h2 class="titulo-questao">QUESTÃO 41</h2>
+      <div class="enunciado">
+        <p><strong>QUESTÃO 41 – À luz da Lei nº 14.133/2021, no que se refere à dispensa de licitação, assinale a<br>alternativa correta.</strong></p>
+        <p class="alternativa">A) A dispensa de licitação por valor afasta a necessidade de formalização de processo administrativo,<br>desde que o gestor comprove a compatibilidade do preço com o praticado no mercado.</p>
+        <p class="alternativa">B) É dispensável a licitação para contratação que envolva valores inferiores aos limites legais, hipótese<br>em que a Administração fica desobrigada de realizar estimativa prévia de preços.</p>
+        <p class="alternativa">C) A dispensa de licitação exige a instrução de processo administrativo com a caracterização da<br>situação que a justifica, a razão da escolha do fornecedor e a justificativa do preço.</p>
+        <p class="alternativa">D) A contratação direta por dispensa de licitação dispensa a observância dos princípios da legalidade,<br>impessoalidade e publicidade, em razão da excepcionalidade do procedimento.</p>
+      </div>
+      <div class="resolucao">
+        <h3>Resolução detalhada</h3>
+        <div class="bloco"><strong>Regra central:</strong> a contratação direta, seja por dispensa ou por inexigibilidade, não significa contratação sem processo. A Lei nº 14.133/2021 exige a formalização e a instrução de processo administrativo.</div>
+        <p>O art. 72 da Lei nº 14.133/2021 estabelece que o processo de contratação direta deve ser instruído, conforme o caso, com documentos como:</p>
+        <ul>
+          <li>documento de formalização da demanda;</li>
+          <li>estimativa da despesa;</li>
+          <li>parecer jurídico e pareceres técnicos, quando cabíveis;</li>
+          <li>demonstração da compatibilidade da previsão de recursos orçamentários;</li>
+          <li>comprovação de que o contratado preenche os requisitos de habilitação;</li>
+          <li>razão da escolha do contratado;</li>
+          <li>justificativa do preço;</li>
+          <li>autorização da autoridade competente.</li>
+        </ul>
+        <div class="analise-alt incorreta"><strong>Alternativa A — Incorreta.</strong><br>A dispensa por valor não elimina a necessidade de processo administrativo. A contratação continua sujeita à formalização, à motivação, à estimativa de preços e à demonstração da regularidade da escolha.</div>
+        <div class="analise-alt incorreta"><strong>Alternativa B — Incorreta.</strong><br>Mesmo quando o valor está abaixo dos limites legais de dispensa, a Administração não fica desobrigada de realizar estimativa prévia de preços. É necessário demonstrar que o preço contratado é compatível com o mercado.</div>
+        <div class="analise-alt correta"><strong>Alternativa C — Correta.</strong><br>A alternativa apresenta exigências típicas da instrução do processo de contratação direta: caracterização da situação que justifica a dispensa, razão da escolha do fornecedor e justificativa do preço.</div>
+        <div class="analise-alt incorreta"><strong>Alternativa D — Incorreta.</strong><br>A contratação direta continua submetida aos princípios administrativos, entre eles legalidade, impessoalidade, moralidade, publicidade, eficiência, planejamento e motivação.</div>
+        <div class="gabarito">GABARITO: C</div>
+      </div>
+    </section>
+
+    <section class="questao">
+      <h2 class="titulo-questao">QUESTÃO 42</h2>
+      <div class="enunciado">
+        <p><strong>QUESTÃO 42 – Uma entidade apresentou, ao final de determinado exercício, os seguintes dados<br>extraídos de suas demonstrações contábeis:</strong></p>
+        <p> Ativo Circulante: R$ 300.000<br> Ativo Não Circulante: R$ 700.000<br> Passivo Circulante: R$ 200.000<br> Passivo Não Circulante: R$ 400.000<br> Patrimônio Líquido: R$ 400.000</p>
+        <p>Com base nessas informações, um analista concluiu corretamente que:</p>
+        <p class="alternativa">A) A entidade apresenta liquidez corrente inferior a 1 e elevado grau de dependência de capital de<br>terceiros.</p>
+        <p class="alternativa">B) A entidade possui liquidez corrente superior a 1 e estrutura de capital com predominância de<br>recursos próprios.</p>
+        <p class="alternativa">C) A entidade apresenta liquidez corrente superior a 1 e grau de endividamento, em relação ao ativo,<br>superior a 50% do ativo total.</p>
+        <p class="alternativa">D) A entidade possui liquidez corrente igual a 1 e equilíbrio entre capital próprio e de terceiros.</p>
+      </div>
+      <div class="resolucao">
+        <h3>1. Cálculo do ativo total</h3>
+        <div class="formula">Ativo Total = Ativo Circulante + Ativo Não Circulante<br>Ativo Total = 300.000 + 700.000 = R$ 1.000.000</div>
+        <h3>2. Cálculo do capital de terceiros</h3>
+        <div class="formula">Capital de Terceiros = Passivo Circulante + Passivo Não Circulante<br>Capital de Terceiros = 200.000 + 400.000 = R$ 600.000</div>
+        <h3>3. Liquidez corrente</h3>
+        <div class="formula">Liquidez Corrente = Ativo Circulante ÷ Passivo Circulante<br>Liquidez Corrente = 300.000 ÷ 200.000 = 1,5</div>
+        <p>Como o índice é 1,5, a entidade possui R$ 1,50 em ativos circulantes para cada R$ 1,00 de obrigações de curto prazo. Portanto, a liquidez corrente é superior a 1.</p>
+        <h3>4. Grau de endividamento em relação ao ativo</h3>
+        <div class="formula">Grau de Endividamento = Capital de Terceiros ÷ Ativo Total<br>Grau de Endividamento = 600.000 ÷ 1.000.000 = 0,60 = 60%</div>
+        <p>Assim, 60% do ativo total é financiado por recursos de terceiros. O patrimônio líquido representa 40% do financiamento total.</p>
+        <div class="analise-alt incorreta"><strong>Alternativa A — Incorreta.</strong><br>A liquidez corrente é 1,5, portanto é superior a 1.</div>
+        <div class="analise-alt incorreta"><strong>Alternativa B — Incorreta.</strong><br>Não há predominância de recursos próprios. O capital próprio representa 40%, enquanto o capital de terceiros representa 60%.</div>
+        <div class="analise-alt correta"><strong>Alternativa C — Correta.</strong><br>A liquidez corrente é superior a 1 e o grau de endividamento é 60%, portanto superior a 50% do ativo total.</div>
+        <div class="analise-alt incorreta"><strong>Alternativa D — Incorreta.</strong><br>A liquidez corrente não é igual a 1, e não existe equilíbrio entre capital próprio e de terceiros.</div>
+        <div class="gabarito">GABARITO: C</div>
+      </div>
+    </section>
+
+    <section class="questao">
+      <h2 class="titulo-questao">QUESTÃO 43</h2>
+      <div class="enunciado">
+        <p><strong>QUESTÃO 43 – Ao final do exercício financeiro, o Município de Araquari inscreveu em restos a pagar<br>uma despesa regularmente empenhada, mas cujo serviço ainda não havia sido prestado até 31 de<br>dezembro. Considerando a contabilidade aplicada ao setor público, assinale a alternativa correta.</strong></p>
+        <p class="alternativa">A) Trata-se de restos a pagar não processados, não havendo, até o momento da inscrição,<br>reconhecimento de variação patrimonial diminutiva.</p>
+        <p class="alternativa">B) Trata-se de restos a pagar processados, pois a despesa já foi empenhada, independentemente da<br>ocorrência da liquidação.</p>
+        <p class="alternativa">C) Trata-se de restos a pagar processados, sendo obrigatório o reconhecimento da variação<br>patrimonial diminutiva no momento do empenho.</p>
+        <p class="alternativa">D) Trata-se de restos a pagar não processados, com reconhecimento de variação patrimonial<br>diminutiva no momento do pagamento.</p>
+      </div>
+      <div class="resolucao">
+        <h3>Resolução detalhada</h3>
+        <p>Restos a pagar são despesas empenhadas, mas não pagas até 31 de dezembro. Eles se dividem em:</p>
+        <div class="bloco"><strong>Restos a pagar processados:</strong> a despesa foi empenhada e liquidada, mas ainda não foi paga.</div>
+        <div class="bloco"><strong>Restos a pagar não processados:</strong> a despesa foi empenhada, mas ainda não foi liquidada.</div>
+        <p>No caso apresentado, o serviço ainda não havia sido prestado. Portanto, não ocorreu a liquidação, pois ainda não foi verificado o direito adquirido pelo credor.</p>
+        <p>Consequentemente, a despesa deve ser classificada como <strong>restos a pagar não processados</strong>.</p>
+        <p>Além disso, como o serviço ainda não foi prestado, em regra ainda não ocorreu o fato gerador patrimonial. Logo, não há reconhecimento de variação patrimonial diminutiva apenas em razão do empenho.</p>
+        <div class="analise-alt correta"><strong>Alternativa A — Correta.</strong><br>A despesa foi empenhada, mas não liquidada. Trata-se de restos a pagar não processados e, até esse momento, não houve reconhecimento de VPD referente ao serviço ainda não prestado.</div>
+        <div class="analise-alt incorreta"><strong>Alternativa B — Incorreta.</strong><br>O simples empenho não transforma a despesa em restos a pagar processados. É indispensável que tenha ocorrido a liquidação.</div>
+        <div class="analise-alt incorreta"><strong>Alternativa C — Incorreta.</strong><br>A VPD não é reconhecida obrigatoriamente no momento do empenho. O empenho é um estágio da execução orçamentária.</div>
+        <div class="analise-alt incorreta"><strong>Alternativa D — Incorreta.</strong><br>A VPD não é reconhecida necessariamente no pagamento. O pagamento representa a extinção da obrigação; o reconhecimento patrimonial segue o regime de competência.</div>
+        <div class="gabarito">GABARITO: A</div>
+      </div>
+    </section>
+
+    <section class="questao">
+      <h2 class="titulo-questao">QUESTÃO 44</h2>
+      <div class="enunciado">
+        <p><strong>QUESTÃO 44 – No contexto da auditoria governamental, uma equipe de auditoria, ao executar<br>trabalho em determinado órgão público, identificou inconsistências relevantes na execução<br>orçamentária, registrando evidências obtidas por meio de inspeção documental e confirmação externa.<br>Os achados foram devidamente documentados em papéis de trabalho, com indicação de critério,<br>condição, causa e efeito. Ao final, a equipe elaborou relatório contendo recomendações e proposta de<br>encaminhamento aos órgãos competentes. À luz das normas e práticas de auditoria<br>governamental (TCU/INTOSAI), assinale a alternativa correta.</strong></p>
+        <p class="alternativa">A) Os achados de auditoria independem da existência de evidências suficientes e adequadas, podendo<br>ser fundamentados exclusivamente em indícios, desde que registrados nos papéis de trabalho.</p>
+        <p class="alternativa">B) Os papéis de trabalho possuem caráter meramente auxiliar e não integram a documentação formal<br>da auditoria, razão pela qual não precisam sustentar as conclusões apresentadas no relatório.</p>
+        <p class="alternativa">C) O relatório de auditoria deve refletir os achados devidamente suportados por evidências suficientes<br>e adequadas, podendo conter recomendações destinadas ao aperfeiçoamento da gestão pública.</p>
+        <p class="alternativa">D) A auditoria governamental limita-se à verificação da legalidade dos atos administrativos, não<br>abrangendo aspectos de economicidade, eficiência e eficácia.</p>
+      </div>
+      <div class="resolucao">
+        <h3>Resolução detalhada</h3>
+        <p>Os achados de auditoria precisam ser sustentados por evidências que sejam suficientes e adequadas. Isso significa:</p>
+        <ul>
+          <li><strong>suficiência:</strong> quantidade de evidência necessária para fundamentar a conclusão;</li>
+          <li><strong>adequação:</strong> qualidade, relevância e confiabilidade da evidência obtida.</li>
+        </ul>
+        <p>Os papéis de trabalho integram a documentação formal da auditoria. Eles demonstram os procedimentos executados, as evidências obtidas, as análises realizadas e o fundamento das conclusões.</p>
+        <p>O relatório deve apresentar achados consistentes e pode formular recomendações destinadas à correção de falhas e ao aperfeiçoamento da gestão pública.</p>
+        <div class="analise-alt incorreta"><strong>Alternativa A — Incorreta.</strong><br>Achados não podem ser fundamentados exclusivamente em indícios sem suporte suficiente e adequado.</div>
+        <div class="analise-alt incorreta"><strong>Alternativa B — Incorreta.</strong><br>Os papéis de trabalho são parte essencial da documentação e devem sustentar as conclusões do relatório.</div>
+        <div class="analise-alt correta"><strong>Alternativa C — Correta.</strong><br>O relatório deve refletir achados apoiados por evidências suficientes e adequadas e pode conter recomendações para melhorar a gestão.</div>
+        <div class="analise-alt incorreta"><strong>Alternativa D — Incorreta.</strong><br>A auditoria governamental não se limita à legalidade. Também pode avaliar economicidade, eficiência, eficácia e efetividade.</div>
+        <div class="gabarito">GABARITO: C</div>
+      </div>
+    </section>
+
+    <section class="questao">
+      <h2 class="titulo-questao">QUESTÃO 45</h2>
+      <div class="enunciado">
+        <p><strong>QUESTÃO 45 – No âmbito da contabilidade aplicada ao setor público, assinale a alternativa correta<br>acerca do Balanço Patrimonial, do Balanço Orçamentário e do Balanço Financeiro.</strong></p>
+        <p class="alternativa">A) O Balanço Patrimonial evidencia qualitativa e quantitativamente a situação patrimonial do ente<br>público, incluindo bens, direitos, obrigações e patrimônio líquido.</p>
+        <p class="alternativa">B) O Balanço Orçamentário demonstra os ingressos e dispêndios de recursos financeiros, tanto<br>orçamentários quanto extraorçamentários, permitindo a apuração do resultado financeiro do<br>exercício.</p>
+        <p class="alternativa">C) O Balanço Financeiro evidencia a execução da receita e da despesa previstas e realizadas,<br>possibilitando a comparação entre o planejado e o executado.</p>
+        <p class="alternativa">D) O Balanço Patrimonial tem por finalidade principal demonstrar o resultado orçamentário do<br>exercício, evidenciando o superávit ou déficit de execução.</p>
+      </div>
+      <div class="resolucao">
+        <h3>Função de cada demonstração</h3>
+        <div class="bloco"><strong>Balanço Patrimonial:</strong> evidencia ativos, passivos e patrimônio líquido, demonstrando a situação patrimonial do ente.</div>
+        <div class="bloco"><strong>Balanço Orçamentário:</strong> compara receitas previstas com receitas realizadas e despesas fixadas com despesas executadas.</div>
+        <div class="bloco"><strong>Balanço Financeiro:</strong> evidencia ingressos e dispêndios financeiros, orçamentários e extraorçamentários, além dos saldos de caixa.</div>
+        <div class="analise-alt correta"><strong>Alternativa A — Correta.</strong><br>Apresenta corretamente a função do Balanço Patrimonial.</div>
+        <div class="analise-alt incorreta"><strong>Alternativa B — Incorreta.</strong><br>A descrição corresponde ao Balanço Financeiro, e não ao Balanço Orçamentário.</div>
+        <div class="analise-alt incorreta"><strong>Alternativa C — Incorreta.</strong><br>A comparação entre previsão e execução pertence ao Balanço Orçamentário.</div>
+        <div class="analise-alt incorreta"><strong>Alternativa D — Incorreta.</strong><br>O resultado orçamentário é evidenciado pelo Balanço Orçamentário, não sendo a finalidade principal do Balanço Patrimonial.</div>
+        <div class="gabarito">GABARITO: A</div>
+      </div>
+    </section>
+
+    <section class="questao">
+      <h2 class="titulo-questao">QUESTÃO 46</h2>
+      <div class="enunciado">
+        <p><strong>QUESTÃO 46 – No encerramento do exercício financeiro no âmbito da contabilidade aplicada ao setor<br>público, assinale a alternativa correta.</strong></p>
+        <p class="alternativa">A) As despesas empenhadas e não liquidadas até 31 de dezembro devem ser canceladas<br>obrigatoriamente, sendo vedada sua inscrição em restos a pagar.</p>
+        <p class="alternativa">B) As despesas empenhadas e liquidadas, mas não pagas até o final do exercício, devem ser inscritas<br>em restos a pagar processados, mantendo o registro da obrigação no passivo.</p>
+        <p class="alternativa">C) As receitas arrecadadas e não previstas na Lei Orçamentária Anual não devem ser reconhecidas no<br>exercício, devendo ser registradas apenas no exercício seguinte.</p>
+        <p class="alternativa">D) O encerramento do exercício impede o reconhecimento de variações patrimoniais relativas a fatos<br>ocorridos até 31 de dezembro que ainda não tenham sido pagos.</p>
+      </div>
+      <div class="resolucao">
+        <h3>Resolução detalhada</h3>
+        <p>Ao final do exercício, as despesas empenhadas e não pagas podem ser inscritas em restos a pagar, observadas as condições legais.</p>
+        <ul>
+          <li>se já foram liquidadas: restos a pagar processados;</li>
+          <li>se ainda não foram liquidadas: restos a pagar não processados.</li>
+        </ul>
+        <p>Quando a despesa foi liquidada, já houve o reconhecimento do direito do credor. Por isso, a obrigação permanece registrada no passivo até o pagamento.</p>
+        <div class="analise-alt incorreta"><strong>Alternativa A — Incorreta.</strong><br>Despesas empenhadas e não liquidadas podem, atendidos os requisitos, ser inscritas em restos a pagar não processados.</div>
+        <div class="analise-alt correta"><strong>Alternativa B — Correta.</strong><br>Despesas empenhadas e liquidadas, mas não pagas, são inscritas em restos a pagar processados, permanecendo a obrigação no passivo.</div>
+        <div class="analise-alt incorreta"><strong>Alternativa C — Incorreta.</strong><br>Receitas efetivamente arrecadadas são reconhecidas no exercício da arrecadação, ainda que não previstas originalmente.</div>
+        <div class="analise-alt incorreta"><strong>Alternativa D — Incorreta.</strong><br>O regime de competência patrimonial exige o reconhecimento dos fatos ocorridos até 31 de dezembro, ainda que o pagamento aconteça posteriormente.</div>
+        <div class="gabarito">GABARITO: B</div>
+      </div>
+    </section>
+
+    <section class="questao">
+      <h2 class="titulo-questao">QUESTÃO 47</h2>
+      <div class="enunciado">
+        <p><strong>QUESTÃO 47 – À luz da Constituição da República Federativa do Brasil de 1988, no que se refere às<br>vinculações constitucionais de receitas, assinale a alternativa correta.</strong></p>
+        <p class="alternativa">A) A Constituição Federal veda, como regra, a vinculação de receitas de impostos a órgão, fundo ou<br>despesa, admitindo exceções expressamente previstas, como nas áreas de saúde e educação e na<br>prestação de garantias às operações de crédito por antecipação de receita.</p>
+        <p class="alternativa">B) A vinculação de receitas de impostos é livremente permitida, desde que prevista na Lei<br>Orçamentária Anual e compatível com o plano plurianual.</p>
+        <p class="alternativa">C) A Constituição proíbe a vinculação de receitas de impostos apenas para despesas correntes,<br>permitindo-a irrestritamente para despesas de capital.</p>
+        <p class="alternativa">D) A vedação à vinculação de receitas de impostos não se aplica aos municípios, em razão de sua<br>autonomia federativa.</p>
+      </div>
+      <div class="resolucao">
+        <h3>Resolução detalhada</h3>
+        <p>A Constituição Federal estabelece, como regra, a vedação à vinculação da receita de impostos a órgão, fundo ou despesa.</p>
+        <p>Essa vedação não é absoluta. A própria Constituição admite exceções expressas, entre elas:</p>
+        <ul>
+          <li>repartição constitucional das receitas tributárias;</li>
+          <li>manutenção e desenvolvimento do ensino;</li>
+          <li>ações e serviços públicos de saúde;</li>
+          <li>prestação de garantias às operações de crédito por antecipação de receita;</li>
+          <li>outras hipóteses previstas constitucionalmente.</li>
+        </ul>
+        <div class="analise-alt correta"><strong>Alternativa A — Correta.</strong><br>Apresenta a regra constitucional e algumas de suas exceções expressamente autorizadas.</div>
+        <div class="analise-alt incorreta"><strong>Alternativa B — Incorreta.</strong><br>A Lei Orçamentária Anual não pode criar livremente vinculações de receitas de impostos fora das hipóteses constitucionais.</div>
+        <div class="analise-alt incorreta"><strong>Alternativa C — Incorreta.</strong><br>A vedação não depende da classificação da despesa como corrente ou de capital.</div>
+        <div class="analise-alt incorreta"><strong>Alternativa D — Incorreta.</strong><br>A regra também se aplica aos municípios.</div>
+        <div class="gabarito">GABARITO: A</div>
+      </div>
+    </section>
+
+    <section class="questao">
+      <h2 class="titulo-questao">QUESTÃO 48</h2>
+      <div class="enunciado">
+        <p><strong>QUESTÃO 48 – Considerando as disposições da Lei Complementar nº 188/2014 de Araquari, assinale<br>a alternativa correta.</strong></p>
+        <p class="alternativa">A) A evolução funcional dos servidores públicos municipais ocorre de forma automática,<br>independentemente de avaliação de desempenho ou cumprimento de requisitos estabelecidos em<br>lei.</p>
+        <p class="alternativa">B) A estrutura de vencimentos dos cargos públicos municipais é composta exclusivamente pelo<br>vencimento básico, sendo vedada a concessão de vantagens permanentes ou transitórias.</p>
+        <p class="alternativa">C) O enquadramento no plano de cargos e carreiras prescinde da análise das atribuições do cargo<br>anteriormente ocupado pelo servidor.</p>
+        <p class="alternativa">D) A progressão na carreira dos servidores está condicionada ao atendimento de critérios definidos na<br>legislação municipal.</p>
+      </div>
+      <div class="resolucao">
+        <h3>Resolução detalhada</h3>
+        <p>Os planos de cargos e carreiras normalmente estabelecem critérios objetivos para a evolução funcional, como tempo de serviço, avaliação de desempenho, qualificação ou outros requisitos previstos na legislação.</p>
+        <p>A progressão não ocorre de forma livre ou automática. Ela depende do cumprimento das condições estabelecidas na norma municipal.</p>
+        <div class="analise-alt incorreta"><strong>Alternativa A — Incorreta.</strong><br>A evolução funcional não ocorre independentemente de requisitos legais.</div>
+        <div class="analise-alt incorreta"><strong>Alternativa B — Incorreta.</strong><br>A remuneração do servidor pode compreender o vencimento básico e vantagens previstas em lei.</div>
+        <div class="analise-alt incorreta"><strong>Alternativa C — Incorreta.</strong><br>O enquadramento deve observar o cargo, suas atribuições e os critérios estabelecidos no plano.</div>
+        <div class="analise-alt correta"><strong>Alternativa D — Correta.</strong><br>A progressão na carreira depende do atendimento dos critérios definidos pela legislação municipal.</div>
+        <div class="gabarito">GABARITO: D</div>
+      </div>
+    </section>
+
+    <section class="questao">
+      <h2 class="titulo-questao">QUESTÃO 49</h2>
+      <div class="enunciado">
+        <p><strong>QUESTÃO 49 – No âmbito do Plano de Contas Aplicado ao Setor Público (PCASP), assinale a<br>alternativa correta.</strong></p>
+        <p class="alternativa">A) As contas do PCASP são estruturadas exclusivamente para o registro de fatos patrimoniais, não<br>contemplando informações de natureza orçamentária ou de controle.</p>
+        <p class="alternativa">B) A natureza da informação das contas no PCASP limita-se às categorias patrimonial e orçamentária,<br>não havendo classificação específica para atos potenciais ou de controle.</p>
+        <p class="alternativa">C) As contas patrimoniais do PCASP destinam-se ao registro de variações qualitativas, não abrangendo<br>variações quantitativas do patrimônio líquido.</p>
+        <p class="alternativa">D) O PCASP possui estrutura padronizada nacionalmente, com detalhamento pelos entes,<br>contemplando contas de natureza patrimonial, orçamentária e de controle, permitindo o registro<br>integrado dos atos e fatos da gestão pública.</p>
+      </div>
+      <div class="resolucao">
+        <h3>Resolução detalhada</h3>
+        <p>O PCASP foi estruturado para padronizar os registros contábeis no setor público brasileiro e permitir a consolidação das contas públicas.</p>
+        <p>As contas são organizadas segundo três naturezas da informação:</p>
+        <ul>
+          <li><strong>patrimonial;</strong></li>
+          <li><strong>orçamentária;</strong></li>
+          <li><strong>controle.</strong></li>
+        </ul>
+        <p>A natureza patrimonial registra ativos, passivos, variações patrimoniais aumentativas e diminutivas, além de variações qualitativas e quantitativas. A natureza orçamentária acompanha a aprovação e a execução do orçamento. A natureza de controle registra atos potenciais e outros controles da gestão.</p>
+        <div class="analise-alt incorreta"><strong>Alternativa A — Incorreta.</strong><br>O PCASP não se limita a fatos patrimoniais.</div>
+        <div class="analise-alt incorreta"><strong>Alternativa B — Incorreta.</strong><br>Também existe a natureza de informação de controle.</div>
+        <div class="analise-alt incorreta"><strong>Alternativa C — Incorreta.</strong><br>As contas patrimoniais abrangem tanto variações qualitativas quanto quantitativas.</div>
+        <div class="analise-alt correta"><strong>Alternativa D — Correta.</strong><br>Resume corretamente a estrutura nacional padronizada e as três naturezas de informação do PCASP.</div>
+        <div class="gabarito">GABARITO: D</div>
+      </div>
+    </section>
+
+    <section class="questao">
+      <h2 class="titulo-questao">QUESTÃO 50</h2>
+      <div class="enunciado">
+        <p><strong>QUESTÃO 50 – No âmbito da Demonstração dos Fluxos de Caixa (DFC) aplicada ao setor público,<br>assinale a alternativa correta.</strong></p>
+        <p class="alternativa">A) Os fluxos de caixa das atividades operacionais compreendem as transações relacionadas à<br>execução orçamentária da receita e da despesa, incluindo operações de crédito.</p>
+        <p class="alternativa">B) Os fluxos de caixa das atividades de investimento incluem, entre outros, os ingressos e dispêndios<br>relacionados à aquisição e alienação de ativos não circulantes.</p>
+        <p class="alternativa">C) Os fluxos de caixa das atividades de financiamento abrangem operações de crédito, não incluindo<br>os pagamentos relativos à amortização da dívida pública.</p>
+        <p class="alternativa">D) A DFC evidencia as variações patrimoniais ocorridas no exercício, independentemente da<br>movimentação de caixa.</p>
+      </div>
+      <div class="resolucao">
+        <h3>Resolução detalhada</h3>
+        <p>A Demonstração dos Fluxos de Caixa evidencia as entradas e saídas de caixa e equivalentes de caixa, classificadas em atividades operacionais, de investimento e de financiamento.</p>
+        <div class="bloco"><strong>Atividades operacionais:</strong> relacionadas às atividades ordinárias do ente público e às transações que não se enquadram como investimento ou financiamento.</div>
+        <div class="bloco"><strong>Atividades de investimento:</strong> envolvem aquisição e alienação de ativos de longo prazo e outros investimentos que não sejam equivalentes de caixa.</div>
+        <div class="bloco"><strong>Atividades de financiamento:</strong> alteram a composição do endividamento e incluem ingressos de operações de crédito e pagamentos de amortização da dívida.</div>
+        <div class="analise-alt incorreta"><strong>Alternativa A — Incorreta.</strong><br>As operações de crédito são classificadas como atividades de financiamento, e não como operacionais.</div>
+        <div class="analise-alt correta"><strong>Alternativa B — Correta.</strong><br>A aquisição e a alienação de ativos não circulantes fazem parte das atividades de investimento.</div>
+        <div class="analise-alt incorreta"><strong>Alternativa C — Incorreta.</strong><br>Os pagamentos relativos à amortização da dívida pública integram os fluxos de financiamento.</div>
+        <div class="analise-alt incorreta"><strong>Alternativa D — Incorreta.</strong><br>A DFC evidencia movimentações de caixa. As variações patrimoniais são demonstradas principalmente na Demonstração das Variações Patrimoniais.</div>
+        <div class="gabarito">GABARITO: B</div>
+      </div>
+    </section>
+
+    <section class="rodape-final">
+      <h2 class="titulo-questao">GABARITO FINAL</h2>
+      <table>
+        <thead><tr><th>Questão</th><th>Resposta</th></tr></thead>
+        <tbody>
+          <tr><td>41</td><td>C</td></tr>
+          <tr><td>42</td><td>C</td></tr>
+          <tr><td>43</td><td>A</td></tr>
+          <tr><td>44</td><td>C</td></tr>
+          <tr><td>45</td><td>A</td></tr>
+          <tr><td>46</td><td>B</td></tr>
+          <tr><td>47</td><td>A</td></tr>
+          <tr><td>48</td><td>D</td></tr>
+          <tr><td>49</td><td>D</td></tr>
+          <tr><td>50</td><td>B</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+</div>
+</body>
+</html>
